@@ -1,4 +1,4 @@
-
+** This is the documentation from `react-native-community/react-native-camera`
 ## Usage
 
 All you need is to `import` `{ RNCamera }` from the `react-native-camera` module and then use the
